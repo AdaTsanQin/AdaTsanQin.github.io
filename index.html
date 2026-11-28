@@ -1,20 +1,21 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ada Qin | Research & Projects</title>
-  <meta name="description" content="Ada Qin — undergraduate researcher in theoretical computer science, logic, and computation." />
+  <meta name="description" content="Ada Qin — Ph.D. student at the University of Michigan interested in programming languages and formal verification." />
   <meta property="og:title" content="Ada Qin | Research & Projects" />
-  <meta property="og:description" content="Undergraduate researcher in theoretical computer science: automata, logic, type systems, and computation." />
+  <meta property="og:description" content="Ph.D. student at the University of Michigan interested in programming languages and formal verification." />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#7f1d1d" />
+  <meta name="theme-color" content="#00274C" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     :root{
-      --bg:#fdfdfd; --muted:#4b5563; --text:#111827; --accent:#7f1d1d; --accent-2:#991b1b;
+      --bg:#fdfdfd; --muted:#4b5563; --text:#111827; --accent:#00274C; --accent-2:#245580; --maize:#FFCB05;
     }
     *{box-sizing:border-box}
     body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
@@ -26,12 +27,13 @@
     nav a{color:var(--text);opacity:.85;font-weight:500}
     nav a:hover{opacity:1}
     .btn{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:6px;background:var(--accent);color:white;font-weight:500}
+    .btn:hover{background:var(--accent-2); color:white;}
     .wrap{max-width:900px;margin:0 auto;padding:28px 20px}
     .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;margin:32px 0}
     h1{font-size: clamp(28px,4vw,42px);margin:6px 0 6px 0;color:var(--accent)}
     .subtitle{color:var(--muted);font-size:1.05rem}
     .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-    .chip{background:#fee2e2;color:#7f1d1d;padding:5px 10px;border-radius:999px;font-size:.84rem}
+    .chip{background:var(--maize);color:var(--accent);padding:5px 10px;border-radius:999px;font-size:.84rem}
     .grid{display:grid;gap:16px}
     .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
     section{margin:40px 0}
@@ -60,78 +62,102 @@
   <main class="wrap">
     <section class="hero">
       <div>
-        <h1>Hello, I’m Ada.</h1>
-        <p class="subtitle">Undergraduate researcher interested in <strong>theoretical computer science</strong>, including automata, logic, type systems, and computational models.</p>
+        <h1>Hello, I'm Ada.</h1>
+        <h2>About me</h2>
+        <p class="subtitle">
+          I am a first-year Ph.D. student in Computer Science and
+          Engineering at the University of Michigan, advised by
+          Professor Jean-Baptiste Jeannin. Prior to joining Michigan,
+          I studied Computer Science at Wesleyan University.
+        </p>
+        <p class="subtitle">
+          My research interests lie in <strong>programming languages
+          and formal verification</strong>. I hope to pursue a career
+          in academia and contribute to the development of mathematical
+          foundations and formal methods for reasoning about
+          computational systems.
+        </p>
         <div class="chips">
-          <span class="chip">Automata</span>
-          <span class="chip">Logic</span>
-          <span class="chip">Type systems</span>
-          <span class="chip">Functional programming</span>
-          <span class="chip">Teaching</span>
+          <span class="chip">Programming Languages</span>
+          <span class="chip">Formal Verification</span>
+          <span class="chip">Signal Temporal Logic</span>
+          <span class="chip">Robustness Semantics</span>
         </div>
         <p style="margin-top:14px">
-          <a class="btn" href="assets/Ada_Qin_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+          <a class="btn" href="assets/Grad_CV.pdf" target="_blank" rel="noopener">Download CV</a>
         </p>
       </div>
       <div>
         <figure>
-          <img src="oral_present.jpg" alt="Visualization or research-related graphic" />
+          <img src="personal.jpg" alt="Personal picture" />
         </figure>
       </div>
     </section>
 
     <section id="research">
-      <h2>Research</h2>
-      <div class="grid grid-2">
-        <article>
-          <h3>Quaternion Rotation &amp; Gimbal Lock Avoidance</h3>
-          <ul class="list">
-          <li>Participated in CIS Summer Research Program under Prof. Ilesanmi Adeboye.</li>
-          <li>Proved lemmas related to the Cayley–Dickson construction (norm preservation, associativity, alternativity).</li>
-          <li>Built a Python-based 3D rotation model comparing quaternions and Euler angles to demonstrate gimbal lock avoidance.</li>
-          <li>Presented results through a poster session and an optional oral presentation at the CIS Summer Research Symposium.</li>
-          </ul>
-          </article>
-      <article>
-      <h3>Logic, Automata, and Computation</h3>
-      <ul class="list">
-      <li>Exploring automata theory and the construction of Turing machines.</li>
-      <li>Studying logical proof systems, lambda calculus, and type inference with unification.</li>
-      <li>Interested in algebraic structures and their computational applications.</li>
-      </ul>
+      <h2>Current Research Projects</h2>
+
+      <article style="margin-bottom:24px">
+        <h3>Generic Online Robustness for Signal Temporal Logic</h3>
+        <p>University of Michigan • Fall 2026 - Present</p>
+        <p>
+          My current research focuses on developing generic online
+          robustness semantics for Signal Temporal Logic (STL),
+          building upon the framework proposed by
+          <a href="https://doi.org/10.1007/978-3-032-26220-2_10"
+             target="_blank" rel="noopener">
+            Chen et al. (FM 2026)
+          </a>.
+          While offline robustness semantics assume access to
+          complete signals, online monitoring requires reasoning
+          about temporal specifications based on partially observed
+          signals. I am interested in characterizing robustness
+          and decidability under incomplete observations and
+          establishing formal relationships between online
+          quantitative and qualitative semantics.
+        </p>
       </article>
-      </div>
-      </section>
+
+      <article>
+        <h3>Quaternion Rotation &amp; Gimbal Lock Avoidance</h3>
+        <p>Wesleyan University • Undergraduate Research</p>
+        <p>
+          Under the supervision of Professor Ilesanmi Adeboye,
+          I studied algebraic properties of the Cayley–Dickson
+          construction and developed a Python-based model
+          demonstrating quaternion rotation and gimbal lock avoidance.
+        </p>
+      </article>
+    </section>
 
     <section id="projects">
-      <h2>Projects</h2>
+      <h2>Selected Undergraduate Projects</h2>
       <div class="grid grid-2">
         <article>
-          <h3>WesDash — Mobile Delivery App Prototype</h3>
-          <p class="muted">COMP333 Software Engineering • Team of 3</p>
-          <ul class="list">
-            <li>Coordinated workflow, organized meetings, and ensured milestone progress.</li>
-            <li>Implemented UI in HTML/CSS/JavaScript; backend APIs in PHP with MySQL.</li>
-            <li>Standardized GitHub structure, resolved merge conflicts, and authored deployment docs.</li>
-          </ul>
-          <p><a href="https://github.com/AdaTsanQin/COMP333" target="_blank" rel="noopener">GitHub Repository →</a></p>
-        </article>
-        <article>
           <h3>SML Logic Calculators</h3>
-          <p class="muted">COMP325 • Spring 2025</p>
-          <ul class="list">
-            <li>LK proof system calculator for sequent derivations.</li>
-            <li>Lambda calculus calculator with substitution and reduction.</li>
-            <li>Type inference calculator using unification for polymorphic types.</li>
-          </ul>
+          <p>
+            Implemented calculators for sequent calculus, lambda
+            calculus reduction, and polymorphic type inference
+            using unification.
+          </p>
         </article>
         <article>
           <h3>Turing Machine — Natural Number Generator</h3>
-          <p class="muted">COMP301 • Fall 2024</p>
-          <ul class="list">
-            <li>Designed a TM with simplified epsilon transitions to generate ℕ sequences.</li>
-            <li>Implemented and tested within a browser-based simulation platform.</li>
-          </ul>
+          <p>
+            Designed and implemented a Turing machine that generates
+            sequences of natural numbers.
+          </p>
+        </article>
+        <article>
+          <h3>WesDash — Mobile Delivery App Prototype</h3>
+          <p>
+            Developed a mobile delivery application prototype
+            with a team of three.
+          </p>
+          <p>
+            <a href="https://github.com/AdaTsanQin/COMP333"
+               target="_blank" rel="noopener">GitHub Repository →</a>
+          </p>
         </article>
       </div>
     </section>
@@ -141,24 +167,29 @@
       <div class="grid grid-2">
         <article>
           <h3>Teaching Assistant — MATH123F</h3>
-          <p class="muted">Mathematical Deduction with Calculus • Fall 2025</p>
-          <ul class="list">
-            <li>Led weekly tutoring; graded assignments; compiled FAQs to inform course improvements.</li>
-          </ul>
+          <p>
+            Mathematical Deduction with Calculus,
+            Wesleyan University • Fall 2025
+          </p>
         </article>
         <article>
           <h3>Volunteer Math &amp; PE Teacher</h3>
-          <p class="muted">Yao Shang Central Primary School, Hebei • Jun–Jul 2024</p>
-          <ul class="list">
-            <li>Designed lessons on binary numbers, prisoner’s dilemma, and introductory topology for grades 4–5.</li>
-          </ul>
+          <p>
+            Yao Shang Central Primary School, Hebei
+            • Summer 2024
+          </p>
         </article>
       </div>
     </section>
 
     <section id="contact">
       <h2>Contact</h2>
-      <p>Email: <a href="mailto:aqin@wesleyan.edu">aqin@wesleyan.edu</a> · GitHub: <a href="https://github.com/AdaTsanQin" target="_blank" rel="noopener">AdaTsanQin</a></p>
+      <p>
+        Email: <a href="mailto:adaqin@umich.edu">adaqin@umich.edu</a>
+        · GitHub:
+        <a href="https://github.com/AdaTsanQin"
+           target="_blank" rel="noopener">AdaTsanQin</a>
+      </p>
     </section>
 
     <footer class="wrap">
